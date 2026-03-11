@@ -1,0 +1,114 @@
+[
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dtbvsj",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "b1602cf49ab4ecdd31a5062c7a952823c73a9aeeb2af107abedb258440e3d5af",
+    "solution_hash": "f4ccdf47edf7d741df61c50c6d9725ba1f7cc28a70292c4ed05589c27b3f9bf5"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dtboc1",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "e8e5eff1b3e10cb0913a551022f65a204b50f4133dd1fa4ddf3f6cb1d1ea8095",
+    "solution_hash": "fc1c40184c253c0cc34e5e9e61b462e3fdbb948645b7bb5f707c25e3b3cae422"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dtbq6g",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "e8e5eff1b3e10cb0913a551022f65a204b50f4133dd1fa4ddf3f6cb1d1ea8095",
+    "solution_hash": "fc1c40184c253c0cc34e5e9e61b462e3fdbb948645b7bb5f707c25e3b3cae422"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1i4vc9d",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "c1d20350b405c52de5faee8e05003e3f62ab6985233ffb2f9f9e613e71155d53",
+    "solution_hash": "0aae5685a233172a45a97676f84c4188aa8643fefd0cf40fb8530353f1f9e7bd"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dtbsib",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "b1602cf49ab4ecdd31a5062c7a952823c73a9aeeb2af107abedb258440e3d5af",
+    "solution_hash": "f4ccdf47edf7d741df61c50c6d9725ba1f7cc28a70292c4ed05589c27b3f9bf5"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1h6x39l",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "26f0a7a4f02fca61eea3b8cf0e5af58e7ae13318eb518f30eda80568049fb615",
+    "solution_hash": "51cb0c1f7dc157f4e880c72671d6aea9bc4b73bca585a2ef47b8282dfb132c48"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1k4dbun",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "153c0160fca4456151a5d6e42e2352d0020d044c50dd36bc14c4be5ff970352b",
+    "solution_hash": "445bb7868dc2f268d25abfa803fc1af54f797123ac855f884007db1bcb9f15b4"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1k2fs17",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "37c01077bba0dc37cb5846f5af913a5d3225b9c58ca56dc563c4a7627d7522f8",
+    "solution_hash": "0a1d2777a68b126ffa538404a021a08fe4a8634aa1b2a1afda6eba2287109bd2"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1k2fwgy",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "37c01077bba0dc37cb5846f5af913a5d3225b9c58ca56dc563c4a7627d7522f8",
+    "solution_hash": "0a1d2777a68b126ffa538404a021a08fe4a8634aa1b2a1afda6eba2287109bd2"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dt0ar2",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "b1602cf49ab4ecdd31a5062c7a952823c73a9aeeb2af107abedb258440e3d5af",
+    "solution_hash": "f4ccdf47edf7d741df61c50c6d9725ba1f7cc28a70292c4ed05589c27b3f9bf5"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1ikcel0",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "90b666c2e3001fa2df5b6cbadab7d796551012eac220f04d5892daac1c87082f",
+    "solution_hash": "2cd3f924a0fb031a935aa9906e3eb990c44d57a2854c537e7db5eb43d307afa7"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1clkull",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "9a158c9d9f9e6152124c94253e6131b359a48272a7371e60f002f1b0e8f62430",
+    "solution_hash": "53245715bba6d4855ae3fe6018abe99d08e2a71756c5d2b5e97eb4e3b6c998f7"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1hmflqq",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "f41534ff8d395290ae9dcd926aa53e7191452fa41d0b888bc918d1e3b5ef5ca6",
+    "solution_hash": "c6500d59f797a777599da5845b5eb271dd25407eb6aef6f7004ad14f0e028a7f"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1b59x1i",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "361ba6009c619e87aca61b62c51641924a08bedb56f6151ffd7cf3b09590ea38",
+    "solution_hash": "e99373dcc1b8e4ffd82d1dd0a50830179fd86322b09724056f4899caae895dbb"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1dbmiw8",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "361ba6009c619e87aca61b62c51641924a08bedb56f6151ffd7cf3b09590ea38",
+    "solution_hash": "e99373dcc1b8e4ffd82d1dd0a50830179fd86322b09724056f4899caae895dbb"
+  },
+  {
+    "source": "reddit_pullpush",
+    "id": "t3_1e79bd9",
+    "reason": "duplicate_exact_hash",
+    "puzzle_hash": "c6b0ff0860d8e510f0c426b8aabd9f6a8711df626a9f15560275abca4d0c1b1e",
+    "solution_hash": "b0dfd2b11ffd2c42300866b08d3aaef8a6342576f18944f87f0c0b5b502255ec"
+  }
+]

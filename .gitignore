@@ -1,0 +1,9 @@
+# Markdown files (except README)
+*.md
+!README.md
+
+# Claude
+.claude/
+
+# Python
+__pycache__/

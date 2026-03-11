@@ -1,0 +1,18 @@
+{
+  "root": "/Users/hiteshlp/spot_diff_scrape/output_unified_5k",
+  "mode": "puzzle",
+  "input_records": 1841,
+  "kept_records": 1825,
+  "removed_records": 16,
+  "invalid_removed_records": 0,
+  "activate": true,
+  "prune_files": true,
+  "pruned_record_dirs": 351,
+  "pruned_files": 367,
+  "outputs": {
+    "kept_json": "/Users/hiteshlp/spot_diff_scrape/output_unified_5k/metadata_deduped_exact.json",
+    "kept_jsonl": "/Users/hiteshlp/spot_diff_scrape/output_unified_5k/metadata_deduped_exact.jsonl",
+    "removed_json": "/Users/hiteshlp/spot_diff_scrape/output_unified_5k/metadata_deduped_removed.json",
+    "summary_json": "/Users/hiteshlp/spot_diff_scrape/output_unified_5k/metadata_deduped_summary.json"
+  }
+}
